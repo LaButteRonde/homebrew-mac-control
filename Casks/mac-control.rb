@@ -1,6 +1,6 @@
 cask "mac-control" do
-  version "1.15.1"
-  sha256 "cd09f6f2a089cdea1e98b179626bdf0a73fe88657a9ff68a85a5f39dbd5251ce"
+  version "1.16.0"
+  sha256 "e7a300d8fb92ba380a22d861f5882925760fd6856bb66a67e1331739965b8643"
 
   url "https://github.com/LaButteRonde/homebrew-mac-control/releases/download/v#{version}/MacControl-darwin-arm64-#{version}.zip"
   name "Mac Control"

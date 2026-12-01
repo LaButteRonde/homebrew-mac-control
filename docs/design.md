@@ -128,6 +128,26 @@ Sans `value`, aucun bouton n'est coché. Un bouton radio n'existe jamais seul : 
 | Onglet | ![Radios, onglet clair](design/radio-onglet-clair.png) | ![Radios, onglet sombre](design/radio-onglet-sombre.png) |
 | Panneau | ![Radios, panneau clair](design/radio-panneau-clair.png) | ![Radios, panneau sombre](design/radio-panneau-sombre.png) |
 
+**Les champs de saisie** (`Rendering/Fields.swift`, `Rendering/TextFields.swift`, contrat 1.7) : les contrôles de macOS,
+clavier, VoiceOver et couleur d'accent compris, rangés comme les autres (le `label` à gauche, le contrôle à droite).
+La **case à cocher** (`toggle` `style: checkbox`) porte son texte à sa droite : un choix parmi d'autres ; l'interrupteur
+reste pour un réglage qui agit tout de suite. Le **curseur** écrit sa valeur à droite, en chiffres de même largeur,
+encre `inkSoft` ; il ne montre ses graduations que jusqu'à 10 crans (au-delà, une piste lisse qui se cale quand même
+sur le pas). Le **compteur** : le nombre, puis − et +. La **date** : le champ date de macOS (style compact : un clic ouvre son
+calendrier), avec l'heure en `dateTime`. Le **mot de passe** : des points, un placeholder qui dit quoi faire ; vidé après Retour. La **recherche** :
+le cadre des autres champs (coins de 5, filet `hairline`), loupe et croix en `inkSoft`, sans libellé. Le **texte long** : son `label`
+au-dessus, un cadre au fond des champs de macOS, cerné du filet, aux coins des champs (5), de `lines` de haut.
+Pendant l'envoi, le curseur, le compteur et les deux zones de texte restent utilisables (on ne coupe ni un glissé ni
+une frappe) ; le plugin reçoit la dernière valeur.
+
+| | Clair | Sombre |
+|---|---|---|
+| Onglet | ![Champs, onglet clair](design/champs-onglet-clair.png) | ![Champs, onglet sombre](design/champs-onglet-sombre.png) |
+| Panneau | ![Champs, panneau clair](design/champs-panneau-clair.png) | ![Champs, panneau sombre](design/champs-panneau-sombre.png) |
+
+(Captures du plugin d'exemple `Catalogue`, faites hors écran : la case cochée et le curseur sortent gris ; dans l'app,
+ils prennent la couleur d'accent.)
+
 ## 5. Les icônes et le voyant de la barre des menus
 
 - **Les icônes** sont des **SF Symbols** (la bibliothèque d'icônes de macOS ; l'app gratuite « SF Symbols » d'Apple
