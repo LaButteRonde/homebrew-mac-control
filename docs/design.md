@@ -105,6 +105,15 @@ La planche de tous les éléments du contrat, tels que Mac Control les dessine :
 (Sur ces captures, faites hors écran, les boutons principaux et l'interrupteur allumé sortent gris : dans l'app, ils
 prennent la couleur d'accent.)
 
+**L'image** (`ImageNode`, `Rendering/ImageNode.swift`, contrat 1.5) : dessinée à sa taille, jamais plus large que la
+surface ni plus haute que sa place (112 points dans le panneau, 360 dans l'onglet) ; coins carrés, au rayon des
+sections (8) ou en cercle. Tant qu'elle se charge, et si elle est refusée, son texte `alt` tient sa place dans une
+boîte `SurfaceBox` avec le symbole `photo`, en `inkSoft` : on sait ce qui manque, la page ne saute pas.
+
+| Clair | Sombre |
+|---|---|
+| ![Images, clair](design/image-clair.png) | ![Images, sombre](design/image-sombre.png) |
+
 ## 5. Les icônes et le voyant de la barre des menus
 
 - **Les icônes** sont des **SF Symbols** (la bibliothèque d'icônes de macOS ; l'app gratuite « SF Symbols » d'Apple
@@ -114,8 +123,9 @@ prennent la couleur d'accent.)
 - **La barre des menus** montre le symbole du plugin dont l'indicateur l'emporte, ou `switch.2`. Avec la teinte
   `lamp`, le symbole garde la couleur de la barre et **un voyant ambre s'allume dans son coin** : on voit d'un coup
   d'œil que le Mac est tenu éveillé.
-- **Pas de logo dessiné** : Mac Control n'a pas d'icône d'app (il vit dans la barre des menus) ; un plugin ne livre
-  pas d'image, il nomme un SF Symbol.
+- **Pas de logo dessiné** : Mac Control n'a pas d'icône d'app (il vit dans la barre des menus) ; l'icône d'un plugin
+  n'est jamais un fichier, il nomme un SF Symbol. L'élément `image` (contrat 1.5) est un **contenu** (capture, QR code,
+  avatar), pas une icône.
 
 ## 6. Le panneau sous l'icône
 
@@ -126,7 +136,8 @@ ne le répète pas dans son arbre.
 
 Le panneau **ne défile jamais** : il ne montre que les plugins en favori (l'étoile des Réglages, en couleur d'accent,
 jamais ambre), chacun dans sa place (10 lignes, 12 éléments : contrat 1.4, § 5 bis). Une section qui ne tient plus
-dans l'écran s'affiche repliée : son titre et une ligne qui renvoie à « Ouvrir ».
+dans l'écran s'affiche repliée : son titre et une ligne qui renvoie à « Ouvrir ». Une image y prend au plus 112 points
+de haut (4 lignes).
 
 ## 7. Refaire les captures
 
