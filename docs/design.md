@@ -116,9 +116,10 @@ Tant qu'elle se charge, et si elle est refusée, son texte `alt` tient sa place 
 | ![Images, clair](design/image-clair.png) | ![Images, sombre](design/image-sombre.png) |
 
 **Le groupe de boutons radio** (`RadioGroupNode`, `Rendering/RadioGroupNode.swift`, contrat 1.6) : le `label` au-dessus,
-puis les boutons radio de macOS (clavier et VoiceOver compris), une option sous l'autre ou côte à côte ; la coche
-prend la couleur d'accent. Sous une option, son `detail` en B612 `caption`, encre `inkSoft`, comme la note d'une
-section. Une option `disabled` est grisée et ne se coche pas ; sa phrase reste lisible, elle dit souvent pourquoi.
+en B612 gras (la question), puis les boutons radio de macOS (clavier et VoiceOver compris), une option sous l'autre
+ou côte à côte, le même air sous chacune ; la coche prend la couleur d'accent. Sous une option, son `detail` en B612 `caption`, encre `inkSoft`, comme la note d'une
+section. Une option `disabled` ne se coche pas : macOS grise son bouton, son texte passe un cran plus doux mais reste
+lisible, et sa phrase dit souvent pourquoi.
 Sans `value`, aucun bouton n'est coché. Un bouton radio n'existe jamais seul : un oui/non est un interrupteur
 (`toggle`). Dans le panneau, au plus 4 options ; au-delà, un `picker` (un menu).
 
