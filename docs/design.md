@@ -107,8 +107,9 @@ prennent la couleur d'accent.)
 
 **L'image** (`ImageNode`, `Rendering/ImageNode.swift`, contrat 1.5) : dessinée à sa taille, jamais plus large que la
 surface ni plus haute que sa place (112 points dans le panneau, 360 dans l'onglet) ; coins carrés, au rayon des
-sections (8) ou en cercle. Tant qu'elle se charge, et si elle est refusée, son texte `alt` tient sa place dans une
-boîte `SurfaceBox` avec le symbole `photo`, en `inkSoft` : on sait ce qui manque, la page ne saute pas.
+sections (8) ou en cercle, toujours cernée du filet `hairline` (une image blanche ne se perd pas sur la surface claire).
+Tant qu'elle se charge, et si elle est refusée, son texte `alt` tient sa place dans un cadre en pointillés, sans fond
+(il ne ressemble pas à un bouton), avec le symbole `photo`, en `inkSoft` : on sait ce qui manque, la page ne saute pas.
 
 | Clair | Sombre |
 |---|---|
