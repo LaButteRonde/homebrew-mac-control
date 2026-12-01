@@ -148,6 +148,25 @@ une frappe) ; le plugin reçoit la dernière valeur.
 (Captures du plugin d'exemple `Catalogue`, faites hors écran : la case cochée et le curseur sortent gris ; dans l'app,
 ils prennent la couleur d'accent.)
 
+**Ce qui se montre** (`Rendering/DisplayNodes.swift`, `Rendering/TableNode.swift`, contrat 1.8). Le **lien** : son texte
+en couleur d'accent (ce qui se clique), une petite flèche quand il ouvre le navigateur ; une adresse refusée laisse le
+texte en `inkSoft`, sans lien. La **pastille** : B612 `caption` gras, en blanc dans une capsule pleine de la teinte de son
+rôle, comme les compteurs de macOS ; `neutral` en encre sur le gris `hairline` ; une seule hauteur (18), un chiffre
+seul fait un rond. La **roue d'attente** : la petite roue de
+macOS et son texte en `inkSoft` (une attente mesurée reste une barre, `progress`). La **jauge** : l'indicateur de
+niveau de macOS, en couleur d'accent, orange (`warning`) puis rouge (`critical`) au seuil, au plus 260 points de large,
+son texte dessous comme une barre. Les **lignes libellé–valeur** : les libellés en `inkSoft`, les valeurs en encre sur
+une même colonne, sélectionnables, B612 Mono pour un chemin. Le **tableau** : celui de macOS, cerné, une ligne sur
+deux teintée, les nombres calés à droite (`align: trailing`), un tiret en `inkSoft` dans une cellule vide ; la ligne
+choisie prend la couleur d'accent ; aussi haut
+que ses lignes jusqu'à 10, puis il défile dedans. Dans le panneau, il se lit en liste (la première colonne en titre,
+les autres dessous en `inkSoft`).
+
+| | Clair | Sombre |
+|---|---|---|
+| Onglet | ![Montrer, onglet clair](design/montrer-onglet-clair.png) | ![Montrer, onglet sombre](design/montrer-onglet-sombre.png) |
+| Panneau | ![Montrer, panneau clair](design/montrer-panneau-clair.png) | ![Montrer, panneau sombre](design/montrer-panneau-sombre.png) |
+
 ## 5. Les icônes et le voyant de la barre des menus
 
 - **Les icônes** sont des **SF Symbols** (la bibliothèque d'icônes de macOS ; l'app gratuite « SF Symbols » d'Apple
