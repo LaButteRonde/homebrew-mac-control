@@ -167,6 +167,24 @@ les autres dessous en `inkSoft`).
 | Onglet | ![Montrer, onglet clair](design/montrer-onglet-clair.png) | ![Montrer, onglet sombre](design/montrer-onglet-sombre.png) |
 | Panneau | ![Montrer, panneau clair](design/montrer-panneau-clair.png) | ![Montrer, panneau sombre](design/montrer-panneau-sombre.png) |
 
+**Ce qui agit** (`Rendering/ActionNodes.swift`, `Rendering/TokensNode.swift`, `Rendering/ShortcutNode.swift`, contrat
+1.9). Le **bouton à menu** : le bouton déroulant de macOS, son symbole et son texte, une ligne `destructive` en rouge
+qui demande confirmation. La **liste modifiable** : la combo box de macOS (`NSComboBox`), au plus 260 points comme un
+champ. Le **puits de couleur** : celui de macOS (`ColorPicker`, sans transparence), son `#RRGGBB` devant en B612 Mono
+`inkSoft` ; dans le panneau, un menu des treize couleurs de macOS, chacune avec sa pastille carrée. Les **étiquettes** :
+un champ cerné comme une zone de texte, chaque mot dans une capsule teintée de la couleur d'accent (15 %) avec son ✕
+`inkSoft`, le champ « Ajouter » (100 points) à la suite, et un ＋ sans bordure qui déroule les suggestions ; les
+capsules passent à la ligne. Le **raccourci** : un bouton cerné qui montre la combinaison en B612 Mono (« ⇧⌘M »),
+« Tapez le raccourci… » en `inkSoft` pendant l'écoute, le ✕ pour l'effacer ; une combinaison prise par macOS ou ce qui
+manque (« Ajoutez ⌘, ⌃ ou ⌥ ») s'écrit dessous, en `caption` `inkSoft`, derrière un triangle.
+
+| | Clair | Sombre |
+|---|---|---|
+| Onglet | ![Agir, onglet clair](design/agir-onglet-clair.png) | ![Agir, onglet sombre](design/agir-onglet-sombre.png) |
+| Panneau | ![Agir, panneau clair](design/agir-panneau-clair.png) | ![Agir, panneau sombre](design/agir-panneau-sombre.png) |
+
+(Captures hors écran : le puits de couleur y garde un cadre clair en sombre ; dans l'app, il suit l'apparence.)
+
 ## 5. Les icônes et le voyant de la barre des menus
 
 - **Les icônes** sont des **SF Symbols** (la bibliothèque d'icônes de macOS ; l'app gratuite « SF Symbols » d'Apple
