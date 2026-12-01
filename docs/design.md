@@ -115,6 +115,18 @@ Tant qu'elle se charge, et si elle est refusée, son texte `alt` tient sa place 
 |---|---|
 | ![Images, clair](design/image-clair.png) | ![Images, sombre](design/image-sombre.png) |
 
+**Le groupe de boutons radio** (`RadioGroupNode`, `Rendering/RadioGroupNode.swift`, contrat 1.6) : le `label` au-dessus,
+puis les boutons radio de macOS (clavier et VoiceOver compris), une option sous l'autre ou côte à côte ; la coche
+prend la couleur d'accent. Sous une option, son `detail` en B612 `caption`, encre `inkSoft`, comme la note d'une
+section. Une option `disabled` est grisée et ne se coche pas ; sa phrase reste lisible, elle dit souvent pourquoi.
+Sans `value`, aucun bouton n'est coché. Un bouton radio n'existe jamais seul : un oui/non est un interrupteur
+(`toggle`). Dans le panneau, au plus 4 options ; au-delà, un `picker` (un menu).
+
+| | Clair | Sombre |
+|---|---|---|
+| Onglet | ![Radios, onglet clair](design/radio-onglet-clair.png) | ![Radios, onglet sombre](design/radio-onglet-sombre.png) |
+| Panneau | ![Radios, panneau clair](design/radio-panneau-clair.png) | ![Radios, panneau sombre](design/radio-panneau-sombre.png) |
+
 ## 5. Les icônes et le voyant de la barre des menus
 
 - **Les icônes** sont des **SF Symbols** (la bibliothèque d'icônes de macOS ; l'app gratuite « SF Symbols » d'Apple
