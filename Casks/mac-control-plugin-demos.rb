@@ -1,6 +1,6 @@
 cask "mac-control-plugin-demos" do
-  version "1.2.2"
-  sha256 "453b076a2f5d177f00c2a02bfb4bba699fcc04cf818945dbe36807b793b44020"
+  version "1.3.0"
+  sha256 "3f32f2ec6c89266906bab6054bb299c27db33a343e01c313b7b9290ec5033c08"
 
   url "https://github.com/LaButteRonde/homebrew-mac-control/releases/download/demos-#{version}/demos-#{version}.zip"
   name "Démos"
