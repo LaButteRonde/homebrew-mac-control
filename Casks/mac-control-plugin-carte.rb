@@ -1,11 +1,11 @@
 cask "mac-control-plugin-carte" do
-  version "1.0.1"
-  sha256 "be35081ef3d81396402a09b472cf6a1b8a1074509d84da89dd19bc7a27f8be31"
+  version "1.1.0"
+  sha256 "6f8a9e01034ae6022170ce04cde5ba091ac0e0c7c69e1535e4257d56943d5ecf"
 
-  url "https://github.com/LaButteRonde/homebrew-mac-control/releases/download/carte-#{version}/carte-#{version}.zip"
+  url "https://github.com/LaButteRonde/mac-control-plugin-carte/releases/download/carte-#{version}/carte-#{version}.zip"
   name "Carte"
-  desc "La carte de décisions dans le navigateur, démarrée et réglée depuis Mac Control"
-  homepage "https://github.com/LaButteRonde/homebrew-mac-control"
+  desc "La carte de décisions dans le navigateur : l'app démarre avec le plugin, montre les cartes d'un dossier, et c'est ton agent qui les écrit."
+  homepage "https://github.com/LaButteRonde/mac-control-plugin-carte"
 
   depends_on formula: "node"
 
