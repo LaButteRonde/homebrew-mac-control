@@ -63,7 +63,8 @@ En code : `.font(.b612(.body))`, `.font(.b612(.title, bold: true))`, `.font(.b61
 ## 3. Les teintes
 
 Chaque jeton a une valeur en clair et une en sombre ; il suit l'apparence de macOS tout seul (`Palette`, dans
-`Sources/MacControl/Theme.swift`).
+`Sources/MacControl/Theme.swift`). Les valeurs viennent du thème `mac-control` de Druide, le design system commun :
+elles se changent là-bas, pas ici.
 
 | Jeton | Clair | Sombre | Usage |
 |---|---|---|---|
@@ -148,7 +149,8 @@ une frappe) ; le plugin reçoit la dernière valeur.
 (Captures du plugin d'exemple `Catalogue`, faites hors écran : la case cochée et le curseur sortent gris ; dans l'app,
 ils prennent la couleur d'accent.)
 
-**Ce qui se montre** (`Rendering/DisplayNodes.swift`, `Rendering/TableNode.swift`, contrat 1.8). Le **lien** : son texte
+**Ce qui se montre** (`Rendering/DisplayNodes.swift`, `Rendering/TableNode.swift`, contrat 1.8). Le lien, la pastille et les lignes
+libellé–valeur sont ceux de Druide ; la roue d'attente et la jauge restent celles de macOS. Le **lien** : son texte
 en couleur d'accent (ce qui se clique), une petite flèche quand il ouvre le navigateur ; une adresse refusée laisse le
 texte en `inkSoft`, sans lien. La **pastille** : B612 `caption` gras, en blanc dans une capsule pleine de la teinte de son
 rôle, comme les compteurs de macOS ; `neutral` en encre sur le gris `hairline` ; une seule hauteur (18), un chiffre
