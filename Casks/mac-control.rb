@@ -12,22 +12,21 @@ cask "mac-control" do
 
   app "Mac Control.app"
 
-  # La régie arrête ses plugins en quittant : elle est quittée proprement avant le remplacement (TERM en filet),
-  # puis relancée par le postflight.
+  # Mise à jour : Homebrew quitte proprement l'app en cours, qui arrête ses plugins (TERM en filet), puis la rouvre
+  # lui-même.
   uninstall quit:   "fr.yayadev.mac-control",
             signal: ["TERM", "fr.yayadev.mac-control"]
-
-  postflight do
-    system_command "/usr/bin/xattr",
-      args: ["-dr", "com.apple.quarantine", "#{appdir}/Mac Control.app"],
-      sudo: false
-    system_command "/usr/bin/open",
-      args: ["-a", "#{appdir}/Mac Control.app"],
-      sudo: false
-  end
 
   zap trash: [
     "~/Library/Application Support/mac-control",
     "~/Library/Preferences/fr.yayadev.mac-control.plist",
   ]
+
+  caveats <<~EOS
+    Mise à jour depuis une version d'avant la 1.32.0, à faire devant le Mac : macOS peut demander de confirmer
+    l'ouverture, puis redemande une fois les autorisations dont les plugins ont besoin.
+
+    Pour démarrer Mac Control après une première installation :
+      open "#{appdir}/Mac Control.app"
+  EOS
 end
