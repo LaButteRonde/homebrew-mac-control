@@ -1,6 +1,6 @@
 cask "mac-control-plugin-carte" do
-  version "1.17.1"
-  sha256 "35a93bbe19ac5999fc802020e31d9e48c9eb4bcfdea92c8644490119bc421ba0"
+  version "1.17.2"
+  sha256 "f0945e57aae29fa9919c4887f2481f752bf2db3268bc2c13444246931dec0f52"
 
   url "https://github.com/LaButteRonde/mac-control-plugin-carte/releases/download/carte-#{version}/carte-#{version}.zip"
   name "Carte"
